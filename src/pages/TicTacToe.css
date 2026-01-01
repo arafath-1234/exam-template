@@ -1,0 +1,19 @@
+.board-container {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-template-rows: repeat(3, 80px);
+
+  gap: 0;           /* ✅ NO space between cells */
+  padding: 0;       /* ✅ NO space inside board */
+  border: 4px solid black;
+  width: fit-content; /* ✅ Board wraps tightly around cells */
+  margin: 20px auto; /* Center board horizontally */
+
+}
+
+.page-center {
+  display: flex;
+  justify-content: center;  /* horizontal */
+  align-items: center;      /* vertical */
+
+}
